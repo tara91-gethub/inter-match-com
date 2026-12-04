@@ -28,6 +28,8 @@ Dating apps bring together people from different backgrounds who may have very d
 
 That is why we speak to both people before making an introduction. We ask what they are looking for, listen to how they talk about relationships and check the details we reasonably can. Then we decide whether we think they would be a good fit for each other.
 
+> **If finding the right person were easy, no one would be single.**
+
 ## What Are You Paying For?
 
 You are paying for the time and work that go into finding someone we think is worth introducing. We get to know you, speak with potential matches and make each introduction with care. We would rather take more time than send you profiles just to show progress.
