@@ -232,6 +232,7 @@ The site should feel:
 - Clean and professional
 
 Prefer restrained luxury styling: dark navy, gold accents, serif headings, generous spacing, real images, and clear CTAs.
+Use the shared blog navy (`bg-dark`) for dark page sections and `bg-bureau-surface` for lighter navy surfaces.
 
 Do not over-personalize the country/city SEO pages with Del content. Keep Del mainly on the About page, with small homepage teasers only if requested.
 

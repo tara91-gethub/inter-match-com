@@ -9,6 +9,9 @@
   .bg-dark {
     background-color: var(--aw-color-bg-page-dark);
   }
+  .bg-bureau-surface {
+    background-color: #10152a;
+  }
   .bg-light {
     background-color: var(--aw-color-bg-page);
   }

@@ -38,7 +38,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
 <header
   class:list={[
     { sticky: isSticky, dark: isDark },
-    'top-0 z-50 w-full border-b border-[#4e453b] bg-[#0e1322] transition-colors duration-300',
+    'top-0 z-50 w-full border-b border-[#4e453b] bg-dark transition-colors duration-300',
   ]}
   {...isSticky ? { 'data-aw-sticky-header': true } : {}}
   {...id ? { id } : {}}
@@ -65,13 +65,13 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
                     <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M19 9l-7 7-7-7" />
                   </svg>
                 </button>
-                <ul class="absolute left-0 top-full z-50 hidden min-w-[180px] border border-[#4e453b] bg-[#161b2b] group-hover:block group-focus-within:block">
+                <ul class="absolute left-0 top-full z-50 hidden min-w-[180px] border border-[#4e453b] bg-bureau-surface group-hover:block group-focus-within:block">
                   {subLinks.map(({ text: text2, href: href2 }) => (
                     <li>
                       <a
                         href={href2}
                         class:list={[
-                          'block px-6 py-3 font-["Noto_Serif"] uppercase tracking-[0.2em] text-[0.65rem] text-white/60 hover:text-[#eac290] hover:bg-[#1a1f2f] transition-colors duration-200 whitespace-nowrap',
+                          'block px-6 py-3 font-["Noto_Serif"] uppercase tracking-[0.2em] text-[0.65rem] text-white/60 hover:text-[#eac290] hover:bg-bureau-surface transition-colors duration-200 whitespace-nowrap',
                           { 'text-[#eac290]': href2 === currentPath },
                         ]}
                       >
@@ -120,7 +120,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
   </div>
 
   <!-- Mobile Nav -->
-  <div class="lg:hidden hidden bg-[#0e1322] border-t border-[#4e453b] px-6 py-6 space-y-4" id="mobile-menu">
+  <div class="lg:hidden hidden bg-dark border-t border-[#4e453b] px-6 py-6 space-y-4" id="mobile-menu">
     {
       links.map(({ text, href, links: subLinks }) => (
         <div>
