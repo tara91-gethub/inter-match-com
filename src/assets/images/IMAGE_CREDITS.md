@@ -1,5 +1,7 @@
 # Image Credits
 
+- `ivory-calla-lily-hero.webp` - Generated editorial artwork for the homepage.
+
 These local city and country images replace watermarked placeholder downloads.
 
 - `blog/couple-surfers-paradise.jpg` - Pexels free stock photo by Rohi Bernard Codillo, taken at Surfers Paradise, Queensland, Australia: https://www.pexels.com/photo/couple-standing-together-on-sea-shore-17797787/
