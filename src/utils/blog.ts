@@ -52,6 +52,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
     image,
     imageAlt,
     tags: rawTags = [],
+    pinnedRelatedPosts,
     category: rawCategory,
     author,
     draft = false,
@@ -89,6 +90,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
 
     category: category,
     tags: tags,
+    pinnedRelatedPosts,
     author: author,
 
     draft: draft,
@@ -249,6 +251,8 @@ export const getStaticPathsBlogTag = async ({ paginate }: { paginate: PaginateFu
 export async function getRelatedPosts(originalPost: Post, maxResults: number = 4): Promise<Post[]> {
   const allPosts = await fetchPosts();
   const originalTagsSet = new Set(originalPost.tags ? originalPost.tags.map((tag) => tag.slug) : []);
+  const pinnedSlugs = [...new Set(originalPost.pinnedRelatedPosts)];
+  const pinOrder = new Map(pinnedSlugs.map((slug, index) => [slug, index]));
 
   const postsWithScores = allPosts.reduce((acc: { post: Post; score: number }[], iteratedPost: Post) => {
     if (iteratedPost.slug === originalPost.slug) return acc;
@@ -270,7 +274,11 @@ export async function getRelatedPosts(originalPost: Post, maxResults: number = 4
     return acc;
   }, []);
 
-  postsWithScores.sort((a, b) => b.score - a.score);
+  postsWithScores.sort((a, b) => {
+    const aOrder = pinOrder.get(a.post.slug) ?? pinOrder.size;
+    const bOrder = pinOrder.get(b.post.slug) ?? pinOrder.size;
+    return aOrder - bOrder || b.score - a.score;
+  });
 
   const selectedPosts: Post[] = [];
   let i = 0;

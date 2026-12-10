@@ -6,6 +6,9 @@ publishDate: 2026-12-10
 image: '~/assets/images/blog/couple-decorating-christmas-tree.jpg'
 imageAlt: 'A couple decorating a Christmas tree together'
 author: 'The Matchmaking Bureau'
+pinnedRelatedPosts:
+  - is-private-matchmaking-worth-it
+  - finding-love-after-divorce
 ---
 
 Christmas dinner is over. The plates are still on the table, the tree lights are on, and the house is quiet for the first time all day. You had a good time with the people you love. And now you wish there was someone beside you to talk to about it.

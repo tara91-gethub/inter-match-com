@@ -28,6 +28,7 @@ export interface Post {
   category?: Taxonomy;
   /**  */
   tags?: Taxonomy[];
+  pinnedRelatedPosts?: string[];
   /**  */
   author?: string;
 
