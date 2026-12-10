@@ -1,5 +1,7 @@
 # Image Credits
 
+- `blog/couple-decorating-christmas-tree.jpg` - Pexels stock photo by Gustavo Fring: https://www.pexels.com/photo/couple-decorating-christmas-tree-together-5888227/
+
 - `ivory-calla-lily-hero.webp` - Generated editorial artwork for the homepage.
 
 These local city and country images replace watermarked placeholder downloads.
